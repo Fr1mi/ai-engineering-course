@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.log
+*.sqlite*
+
+qdrant_chunks/
+data/index_manifest.json
+data/sources/*.pdf
