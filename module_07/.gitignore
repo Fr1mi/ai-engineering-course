@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.log
+*.sqlite*
+
+data/tickets.jsonl
+data/incidents_store.jsonl
