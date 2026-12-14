@@ -1,0 +1,65 @@
+[
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "review",
+    "tokens": 73
+  },
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "status",
+    "tokens": 81
+  },
+  {
+    "tool": "status",
+    "args": {
+      "code": "КМ-101"
+    },
+    "result": {
+      "source": "equipment_status.json",
+      "name": "Конвейер магистральный, цех розлива",
+      "status": "в работе",
+      "note": ""
+    }
+  },
+  {
+    "mode": "required",
+    "choice": "history"
+  },
+  {
+    "tool": "history",
+    "args": {
+      "code": "КМ-101"
+    },
+    "result": {
+      "events": [],
+      "source": "CARD-КМ-101",
+      "card": "в работе"
+    }
+  },
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "review",
+      "finish"
+    ],
+    "choice": "review",
+    "tokens": 132
+  },
+  {
+    "confirmation_request": "Создать заявку на осмотр КМ-101? Введите ДА: "
+  },
+  {
+    "operator_approved": false
+  },
+  {
+    "decision": "Мастер не подтвердил запись."
+  }
+]
