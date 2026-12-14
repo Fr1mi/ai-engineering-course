@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "review",
+    "tokens": 127
+  },
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "status",
+    "tokens": 135
+  },
+  {
+    "tool": "status",
+    "args": {
+      "code": "PUMP-99"
+    },
+    "result": {
+      "error": "Код не найден в реестре или нет статуса"
+    }
+  },
+  {
+    "decision": "Код не найден в реестре или нет статуса"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "history",
+    "tokens": 81
+  },
+  {
+    "tool": "history",
+    "args": {
+      "code": "ЭЛОУ-АВТ-6"
+    },
+    "result": {
+      "events": [],
+      "source": "CARD-ЭЛОУ-АВТ-6",
+      "card": "в работе"
+    }
+  },
+  {
+    "mode": "required",
+    "choice": "status"
+  },
+  {
+    "tool": "status",
+    "args": {
+      "code": "ЭЛОУ-АВТ-6"
+    },
+    "result": {
+      "source": "equipment_status.json",
+      "name": "Установка первичной переработки нефти",
+      "status": "в работе",
+      "note": "Критичная установка. Пуск/останов только персоналом с допуском."
+    }
+  },
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "review",
+      "finish"
+    ],
+    "choice": "review",
+    "tokens": 226
+  },
+  {
+    "confirmation_request": "Создать заявку на осмотр ЭЛОУ-АВТ-6? Введите ДА: "
+  },
+  {
+    "operator_approved": true
+  },
+  {
+    "tool": "create_ticket",
+    "args": {
+      "code": "ЭЛОУ-АВТ-6",
+      "request_id": "b61a57de-1cc6-443c-a192-1fed2cba435a",
+      "confirmed": true
+    },
+    "result": {
+      "id": "b61a57de-1cc6-443c-a192-1fed2cba435a",
+      "code": "ЭЛОУ-АВТ-6",
+      "action": "Осмотр мастером"
+    }
+  },
+  {
+    "decision": {
+      "id": "b61a57de-1cc6-443c-a192-1fed2cba435a",
+      "code": "ЭЛОУ-АВТ-6",
+      "action": "Осмотр мастером"
+    }
+  }
+]

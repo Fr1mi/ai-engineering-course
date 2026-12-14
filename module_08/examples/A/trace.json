@@ -1,0 +1,73 @@
+[
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "status",
+      "history"
+    ],
+    "choice": "history",
+    "tokens": 137
+  },
+  {
+    "tool": "history",
+    "args": {
+      "code": "КМ-101"
+    },
+    "result": {
+      "events": [],
+      "source": "CARD-КМ-101",
+      "card": "в работе"
+    }
+  },
+  {
+    "mode": "required",
+    "choice": "status"
+  },
+  {
+    "tool": "status",
+    "args": {
+      "code": "КМ-101"
+    },
+    "result": {
+      "source": "equipment_status.json",
+      "name": "Конвейер магистральный, цех розлива",
+      "status": "в работе",
+      "note": ""
+    }
+  },
+  {
+    "mode": "GigaChat-2",
+    "options": [
+      "review",
+      "finish"
+    ],
+    "choice": "review",
+    "tokens": 217
+  },
+  {
+    "confirmation_request": "Создать заявку на осмотр КМ-101? Введите ДА: "
+  },
+  {
+    "operator_approved": true
+  },
+  {
+    "tool": "create_ticket",
+    "args": {
+      "code": "КМ-101",
+      "request_id": "d1c20f9b-d2ab-4a9c-a246-20ec0cb86b4c",
+      "confirmed": true
+    },
+    "result": {
+      "id": "d1c20f9b-d2ab-4a9c-a246-20ec0cb86b4c",
+      "code": "КМ-101",
+      "action": "Осмотр мастером"
+    }
+  },
+  {
+    "decision": {
+      "id": "d1c20f9b-d2ab-4a9c-a246-20ec0cb86b4c",
+      "code": "КМ-101",
+      "action": "Осмотр мастером"
+    }
+  }
+]

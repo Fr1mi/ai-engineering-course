@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.log
+*.sqlite*
+/demo-*/
+/live.txt
+/check-*.txt
+
+outbox/
