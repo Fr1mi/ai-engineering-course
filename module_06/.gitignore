@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.log
+*.sqlite*
+
+data/audit_log.jsonl
+data/incidents.json
+data/simulate_outage.flag
